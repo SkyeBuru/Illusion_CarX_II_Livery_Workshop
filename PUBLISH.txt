@@ -1,8 +1,0 @@
-1. Extract this kit.
-2. Upload the contents of Repository files (README.md, CHANGELOG.md, assets/) to the repository's main branch, replacing the starter README.
-3. Open https://github.com/SkyeBuru/Illusion_CarX_II_Livery_Workshop/releases/new
-4. Create tag v0.5.2, title v0.5.2 — Initial Public Beta, paste Release notes.md into the description.
-5. Attach both files from Release assets. Mark as pre-release if desired; note that GitHub's /releases/latest link does not select pre-releases, so change the README link to /releases/tag/v0.5.2 if marked pre-release.
-6. Publish after confirming permission to distribute the engine, mapping data and artwork.
-
-Do not upload the private developer backup. No software build changes were made.
