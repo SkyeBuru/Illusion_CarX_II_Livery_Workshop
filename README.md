@@ -27,6 +27,14 @@ The default output location is the game's Cars folder. The in-app introduction i
 - Portable theme files and game compatibility checking.
 - GitHub release checker and official support links in Settings → About.
 
+**Known Limitations**
+
+- KiNO layer groups and baked groups are currently unsupported by the converter, as CarX Drift Racing Online 2 does not yet support layer grouping.
+- Liveries containing grouped or baked layers may convert incorrectly or have missing decals.
+- Where possible, ungroup layers and restore baked groups to individual decals in KiNO before exporting the .knvis file.
+- Minor differences in decal positioning, scaling and material appearance may occur due to differences between the two games.
+- These limitations may be addressed in future updates as CarX II's livery system develops.
+
 ## Requirements and compatibility
 
 - Windows x64.
