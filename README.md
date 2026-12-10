@@ -25,22 +25,24 @@ The default output location is the game's Cars folder. The in-app introduction i
 - Drag-and-drop import, conversion statistics and optional reports.
 - Custom fonts, backgrounds, colors, transparency and interface styles.
 - Portable theme files and game compatibility checking.
+- GitHub release checker and official support links in Settings → About.
 
 ## Requirements and compatibility
 
 - Windows x64.
 - [.NET 10 Windows Desktop Runtime (x64)](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-10.0.16-windows-x64-installer) for conversion and JSON preparation. The interface opens without it.
 - A compatible installation of CarX II and an exported KiNO livery.
-- THIS DOES NOT WORK WITH KiNO OR IN-GAME CARX DRIFT RACING ONLINE STICKER GROUPS. 
 
 This is a beta utility. Game updates can break compatibility. Check **Settings → General → Check game compatibility**. Some decals or vehicle IDs may not convert, and fitment may need adjustment. Check the result in-game.
 
 ## Security and downloads
 
+Update checks contact GitHub for public release metadata only. Startup checks are optional and off by default; no automatic downloads or installation.
+
 The executable is currently unsigned. Download only from this official repository. Each release includes a SHA-256 checksum of its ZIP. To verify it in PowerShell:
 
 ```powershell
-Get-FileHash .\Illusion_CarX_II_Livery_Workshop_v0.5.2.zip -Algorithm SHA256
+Get-FileHash .\Illusion_CarX_II_Livery_Workshop_v0.5.3.zip -Algorithm SHA256
 ```
 
 Compare the result with `SHA256SUMS.txt` in the corresponding release. The checksum verifies file integrity, not publisher identity or safety. The conversion workers are embedded and temporarily extracted when needed. No separate Python or Go installation is required.

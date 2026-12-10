@@ -1,4 +1,12 @@
-# Release history
+# Changelog
+
+## v0.5.3 — GitHub integration
+
+- Manual update checks and optional startup checks (off by default).
+- Nonblocking GitHub requests with stable numeric version comparison and clear error states.
+- Official repository, releases and issue links.
+- No automatic downloads or installation. Conversion engine unchanged.
+
 
 ## v0.5.2 — Initial public beta
 - Illusion branding, embedded Windows icon, single-executable packaging and concise README.
