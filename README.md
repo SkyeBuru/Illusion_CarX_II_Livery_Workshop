@@ -32,6 +32,7 @@ The default output location is the game's Cars folder. The in-app introduction i
 - Windows x64.
 - [.NET 10 Windows Desktop Runtime (x64)](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-10.0.16-windows-x64-installer) for conversion and JSON preparation. The interface opens without it.
 - A compatible installation of CarX II and an exported KiNO livery.
+- DOES NOT CURRENTLY WORK WITH STICKER GROUPS!
 
 This is a beta utility. Game updates can break compatibility. Check **Settings → General → Check game compatibility**. Some decals or vehicle IDs may not convert, and fitment may need adjustment. Check the result in-game.
 
