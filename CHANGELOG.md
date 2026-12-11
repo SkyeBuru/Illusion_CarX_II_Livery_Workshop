@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.5.4 — Converter usability
+
+- Coarse and fine controls for scale and XYZ, with centered values.
+- Simplified labels and keyboard confirmation for unique destination car matches.
+- Specific input validation messages and removal of the unrelated default car.
+- KiNO disclaimer and documentation of unsupported groups.
+- Existing engine, settings and GitHub update checker preserved.
+
 ## v0.5.3 — GitHub integration
 
 - Manual update checks and optional startup checks (off by default).
