@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.5.5 — CarX II 0.22.0 compatibility
+
+- Restored livery conversion for CarX II 0.22.0.
+- Added Toyota Mark II JZX90 (Kyoto TM90), Toyota Chaser X80 (Kyoto TC18) and Nissan Skyline ER32 Sedan (Nishimo 32S).
+- Improved vehicle detection and compatibility messages.
+- Added a 3,000-layer limit per `.share`. The Workshop counts converted layers and stops oversized exports before saving. Existing files stay intact.
+
 ## v0.5.4 — Converter usability
 
 - Coarse and fine controls for scale and XYZ, with centered values.
