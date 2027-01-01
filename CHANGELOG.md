@@ -1,5 +1,28 @@
 # Changelog
 
+## v0.6.0 — Batch conversion and baked groups
+
+- Queue folders or multiple `.knvis` files and review detected cars before conversion.
+- Override individual fitment, use saved vehicle presets or set batch defaults.
+- Skip, rename or replace existing files. Pause or cancel between files and optionally write one JSON report.
+- Export standalone `.knbgr` files as editable decals with optional XYZ adjustments, scale, yaw and design-specific presets.
+- Download compatible stable updates in About, verify the package and confirm installation before restarting.
+- Start new profiles in dark mode, highlight drag and drop and simplify the in-app release history.
+
+
+## v0.5.7 — Portable metadata and Steam library detection
+
+- Check for verified CarX II 0.22.0 metadata beside the executable before checking the game directory and local backup.
+- Allow conversion with a verified portable file or backup even if the game folder is unavailable.
+- Detect Steam libraries on additional drives and retain saved paths.
+- Show the selected source in Settings → General → Check game compatibility.
+
+## v0.5.6 — Local metadata backup (development build)
+
+- Save a verified copy of compatible metadata locally and check it again before use.
+- Protect the backup against incompatible replacements and allow manual import.
+- Confirmed a 1,000-layer Chaser export using 0.22.0 metadata imported into 0.22.2.
+
 ## v0.5.5 — CarX II 0.22.0 compatibility
 
 - Restored livery conversion for CarX II 0.22.0.
